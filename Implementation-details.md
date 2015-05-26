@@ -2,7 +2,7 @@
 
 The Chess Challenge consist in the development of a software to solve a more generic version of the 8-queens puzzle[[1](http://en.wikipedia.org/wiki/Eight_queens_puzzle)] where:
 
-* The chessmen involved are not only **queens** but also **kings**, **bishops**, **rooks **and **knight**
+* The chessmen involved are not only **queens** but also **kings**, **bishops**, **rooks** and **knights**
 
 * There are **n** chessmen to handle with **n>=0**
 
