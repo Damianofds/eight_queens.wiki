@@ -14,21 +14,21 @@ The Chess Challenge consist in the development of a software to solve a more gen
 
 * **Find distinct solutions** adopting an iterative approach to solve the problem requires an efficient way to select only distinct valid configurations: two configurations that differ each other only by the order of the elements must be considered the same configuration
 
-### Strategy implemented
+### Implemented Algorithm
 
-In order to solve the puzzle an iterative approach [[2](http://en.wikipedia.org/wiki/Eight_queens_puzzle#Exercise_in_algorithm_design)] has been implemented: 
+In order to solve the puzzle an iterative approach [[2](http://en.wikipedia.org/wiki/Eight_queens_puzzle#Exercise_in_algorithm_design)] has been chosen: 
 
 given an input list of chessmen:
 
-1 extract a random chessman from the input list
+1. extract a random chessman from the input list
 
-2 add it to a temporary chessman list (initially empty)
+2. add it to a temporary chessman list (initially empty)
 
-3 Compute the checks for threats with the temporary list
+3. Compute the checks for threats with the temporary list
 
-4 Select all the valid configurations
+4. Select all the valid configurations
 
-5 **if** the temporary list size is equal to the input one a valid solutions is found **else** goto step **1** and use the current list in the step **2**
+5. **if** the temporary list size is equal to the input one a valid solutions is found **else** goto step **1** and use the current list in the step **2**
 
 ### Data Structures implemented
 
