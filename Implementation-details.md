@@ -10,9 +10,9 @@ The Chess Challenge consist in the development of a software to solve a more gen
 
 ### Main issues to address
 
-* *Performance issues* also in case of relatively small input configurations (**N=M~10** and **n~10**) the problem is not treatable with a *brute force solution* 
+* **Performance issues** also in case of relatively small input configurations (**N=M~10** and **n~10**) the problem is not treatable with a *brute force solution* 
 
-* *Find distinct solutions* adopting an iterative approach to solve the problem requires an efficient way to select only distinct valid configurations: two configurations that differ each other only by the order of the elements must be considered the same configuration
+* **Find distinct solutions** adopting an iterative approach to solve the problem requires an efficient way to select only distinct valid configurations: two configurations that differ each other only by the order of the elements must be considered the same configuration
 
 ### Strategy implemented
 
