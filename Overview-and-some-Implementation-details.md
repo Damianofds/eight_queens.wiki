@@ -34,20 +34,24 @@ given an input list of chessmen:
 
 The code is structured in 4 packages under **it.fds.chesschallenge**
 
+
 ```
 it.fds.chesschallenge.engine
 ```
 It contains the implementation of the iterative algorithm described above
+
 
 ```
 it.fds.chesschallenge.model.chessboard
 ```
 The package contains an interface that models the chessboard and an implementation which memorizes the chessmen positions in a boolean matrix.
 
+
 ```
 it.fds.chesschallenge.model.chessman
 ```
 The packages contains the class hierarchy which implements each single chessmen. These objects have a ChessBoard instance as dependency
+
 
 ```
 it.fds.chesschallenge.model.configuration
@@ -65,4 +69,5 @@ provide unit tests for all the developed Classes.
 
 #### References
 [1] http://en.wikipedia.org/wiki/Eight_queens_puzzle
+
 [2] http://en.wikipedia.org/wiki/Eight_queens_puzzle#Exercise_in_algorithm_design
