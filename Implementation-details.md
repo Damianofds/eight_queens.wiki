@@ -16,10 +16,29 @@ The Chess Challenge consist in the development of a software to solve a more gen
 
 ## Strategy implemented
 
-A 
+In order to solve the puzzle an iterative approach [[2](http://en.wikipedia.org/wiki/Eight_queens_puzzle#Exercise_in_algorithm_design)] has been implemented: 
+
+given an input list of chessmen:
+
+1 extract a random chessman from the input list
+
+2 add it to a temporary chessman list (initially empty)
+
+3 Compute the checks for threats with the temporary list
+
+4 Select all the valid configurations
+
+5 **if** the temporary list size is equal to the input one a valid solutions is found **else** goto step **1** and use the current list in the step **2**
 
 ## Data Structures implemented
 
-
+The code is structured in 4 packages under **it.fds.chesschallenge**
+```
+it.fds.chesschallenge.**main**
+it.fds.chesschallenge.model.**chessboard**
+it.fds.chesschallenge.model.**chessman**
+it.fds.chesschallenge.model.**configuration**
+```
 
 [1] http://en.wikipedia.org/wiki/Eight_queens_puzzle
+[2] http://en.wikipedia.org/wiki/Eight_queens_puzzle#Exercise_in_algorithm_design
