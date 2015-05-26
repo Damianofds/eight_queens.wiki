@@ -30,7 +30,7 @@ given an input list of chessmen:
 
 5. **if** the temporary list size is equal to the input one a valid solutions is found **else** goto step **1** and use the current list in the step **2**
 
-### Data Structures implemented
+### Data Structures
 
 The code is structured in 4 packages under **it.fds.chesschallenge**
 
